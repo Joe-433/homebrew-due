@@ -1,8 +1,8 @@
 # Homebrew cask for DUE. Install: brew tap joe-433/due && brew trust joe-433/due && brew install --cask due
 # The release script in the (private) source repository rewrites version and sha256 on every release.
 cask "due" do
-  version "1.6.0"
-  sha256 "906ec22d327ff1c3c46a5794119e8154f85f734204f2bcc06777e3087b6e398f"
+  version "1.6.1"
+  sha256 "e1d52bd16bba726976e6b3316e5dfc16aae224d1e8f6e9a8cec44672d16020c9"
 
   url "https://github.com/Joe-433/homebrew-due/releases/download/v#{version}/Apollo-Live-#{version}.dmg"
   name "Apollo Live"
