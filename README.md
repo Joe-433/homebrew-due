@@ -1,30 +1,28 @@
-# DUE
+<p align="center"><img src="icon.png" width="128" alt=""></p>
+<h1 align="center">Apollo Live</h1>
+<p align="center">Ask Apollo about what a customer just said, without leaving the call.</p>
 
-Releases and the Homebrew cask for **DUE**, a small Mac app for customer calls: press **Ask Apollo** (or ⌃⌥R) and
-it sends what the customer just asked to Apollo, EliseAI's assistant, and opens the chat. DUE keeps the last few
-minutes of the call in memory, transcribed on your Mac; nothing leaves your Mac until you press.
+<p align="center">
+  <a href="https://github.com/Joe-433/homebrew-due/releases/latest/download/Apollo-Live.dmg">
+    <img src="https://img.shields.io/badge/Download_for_Mac-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac">
+  </a><br>
+  <sub>macOS 26 or later · <a href="https://github.com/Joe-433/homebrew-due/releases/latest">What's new</a></sub>
+</p>
 
-This repository holds only the app's releases. You need macOS 26 or later and an EliseAI Apollo account.
+### First time only
+1. Open the DMG and drag **Apollo Live** onto **Applications**.
+2. Press ⌘ Space, type **Apollo Live**, press Return. Mac says it can't open it: click **Done**.
+3. **System Settings › Privacy & Security**. Scroll all the way down › **Open Anyway** › **Open Anyway**.
+   <sub>No Open Anyway? Open Apollo Live again, then look again.</sub>
+4. Setup opens. Follow it.
 
-## Install
+<sub>Updates install themselves.</sub>
 
-**Most people:** download `DUE-<version>.dmg` from the
-[latest release](https://github.com/Joe-433/homebrew-due/releases/latest), open it and drag DUE onto Applications.
+<details><summary>Privacy</summary>
 
-**With Homebrew**, one line:
-
-```bash
-brew tap joe-433/due && brew trust joe-433/due && brew install --cask due
-```
-
-(Homebrew asks you to add and trust any repo that isn't its own before installing from it; that's the first two
-parts.)
-
-The first time, macOS may say DUE can't be opened: go to System Settings > Privacy & Security and click
-**Open Anyway** (once). Then DUE's setup window walks you through your Apollo API key (Apollo > Admin > API Keys >
-New API key), the microphone, system audio recording and Apple's speech model.
-
-## Updates
-
-DUE checks this repository for a new release when it starts and every 6 hours, and offers it in a pop-up
-(**Update and Restart**, **Later**, **Skip This Version**). It never interrupts a recording.
+- Call audio never leaves your Mac. It's transcribed on the Mac.
+- Transcript text is dropped after 5 minutes.
+- Only what you send with **Ask Apollo** goes to Apollo.
+- Your Apollo key is kept in your Mac's keychain.
+- Once a day the app sends an anonymous version ping: a random ID, the app and macOS versions and the Mac's chip type. Nothing else, and your IP address isn't stored.
+</details>
