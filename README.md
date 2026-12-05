@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Joe-433/homebrew-due/releases/latest/download/Apollo-Live.dmg">
-    <img src="https://img.shields.io/badge/Download_for_Mac-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac" height="64">
+    <img src="https://img.shields.io/badge/Download_for_Mac-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac" width="360">
   </a><br>
   <sub>macOS 26 or later · <a href="https://github.com/Joe-433/homebrew-due/releases/latest">What's new</a></sub>
 </p>
