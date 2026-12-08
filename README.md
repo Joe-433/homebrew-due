@@ -24,5 +24,5 @@
 - Transcript text is dropped after 5 minutes.
 - Only what you send with **Ask Apollo** goes to Apollo.
 - Your Apollo key is kept in your Mac's keychain.
-- Once a day the app sends an anonymous version ping: a random ID, the app and macOS versions and the Mac's chip type. Nothing else, and your IP address isn't stored.
+- Once a day the app sends a version ping: a random ID, the name you typed in Setup, the app and macOS versions and the Mac's chip type. Nothing else, and your IP address isn't stored.
 </details>
